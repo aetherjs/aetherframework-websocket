@@ -1,0 +1,50 @@
+{
+  "name": "@aetherframework/websocket",
+  "version": "1.0.0",
+  "description": "Zero-dependency WebSocket server implementation for AetherJS",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "module",
+  "scripts": {
+    "start:basic": "node examples/basic-server.js",
+    "start:chat": "node examples/chat-server.js",
+    "start:api": "node examples/realtime-api.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "websocket",
+    "factory-pattern",
+    "zero-dependency",
+    "high-performance",
+    "esm"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.6.1",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "jsdoc": "^4.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+ "author": "Aether Framework Team",
+   "license": "MIT",
+   "repository": {
+      "type": "git",
+      "url": "https://github.com/aetherjs/aetherframework-websocket.git"
+   },
+   "bugs": {
+      "url": "https://github.com/aetherjs/aetherframework-websocket/issues",
+      "email": "support@aetherjs.org"
+   },
+   "homepage": "https://www.aetherjs.org",
+  "files": [
+    "index.js",
+    "server.js",
+    "connection.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
