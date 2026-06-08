@@ -1,6 +1,6 @@
 {
   "name": "@aetherframework/websocket",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency WebSocket server implementation for AetherJS",
   "main": "index.js",
   "types": "index.d.ts",
